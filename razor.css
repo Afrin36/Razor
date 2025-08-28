@@ -1,0 +1,333 @@
+*{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        border: border-box;
+}
+#navbar{
+    height: 50px;
+    width: 205vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    box-shadow: 2px 2px 2px green;
+}
+.insidenav{
+    color: white;
+    text-decoration: none;
+}
+#razorsymbol{
+    height: 40px;
+    width:40px;
+}
+#downnavbar{
+    height: 50px;
+    width: 205vh;
+    background-color: gray;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#shop{
+    color: white;
+    text-decoration: none;
+}
+#razor1{
+    height: 700px;
+    width: 205vh;
+    background-image: url(./razor1.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+#head1{
+    color: white;
+    margin-left: 600px;
+}
+#head2{
+    color: white;
+    font-size: 30px;
+    font-weight: 200;
+    margin-left: 440px;
+}
+#learn_1{
+    color: white;
+    text-decoration: none;
+    margin-left: 680px;
+    font-size: 20px;
+}
+#buy_1{
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 20px;
+}
+#middle{
+    height: 10px;
+    width: 205vh;
+    background-color: gray;
+}
+#razor2{
+    height: 700px;
+    width: 205vh;
+    background-image: url(./razor2.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#head3{
+    color: white;
+    margin-left: 600px;
+}
+#head4{
+    color: white;
+    font-size: 25px;
+    margin-left: 700px;
+}
+#learn_2{
+    color: white;
+    text-decoration: none;
+    margin-left: 760px;
+}
+#razor3{
+    height: 700px;
+    width: 205vh;
+    background-image: url(./razor3.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#head5{
+    color: white;
+    margin-left: 550px;
+}
+#head6{
+    color: white;
+    font-size: 25px;
+    margin-left: 600px;
+}
+#learn_3{
+    color: white;
+    text-decoration: none;
+    margin-left: 760px;
+}
+#razor4{
+    height: 2000px;
+    width: 205vh;
+    background-color: rgb(58, 56, 56);
+    display:grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 33% 33% 33%;
+    grid-gap: 0;
+}
+#inside_razor5{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor4.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    
+}
+#head7{
+    color: white;
+    margin-left: 200px;
+}
+#head8{
+    color: white;
+    margin-left: 250px;
+}
+#learn_4{
+    color: white;
+    text-decoration: none;
+    margin-left: 290px;
+}
+#learn_5{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+#inside_razor6{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor5.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 10px;
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+#head9{
+    color: white;
+    margin-left: 200px;
+}
+#head10{
+    color: white;
+    margin-left: 280px;
+}
+#learn_6{
+    color: white;
+    text-decoration: none;
+    margin-left: 330px;
+}
+#inside_razor7{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor6.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    margin-top: opx;
+}
+#head11{
+    color: white;
+    margin-left: 200px;
+}
+#head12{
+    color: white;
+    margin-left: 250px;
+}
+#learn_7{
+    color: white;
+    text-decoration: none;
+    margin-left: 300px;
+}
+#learn_8{
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+}
+#inside_razor8{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor7.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 10px;
+    grid-column: 2/3;
+    grid-row:2/3 ;
+}
+#head13{
+    color: white;
+    margin-left: 150px;
+}
+#head14{
+    color: white;
+    margin-left: 300px;
+}
+#learn_9{
+    color: white;
+    text-decoration: none;
+    margin-left: 350px;
+}
+#inside_razor9{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor8.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-column: 1/2;
+    grid-row: 3/4;
+    
+}
+#head15{
+    color: white;
+    margin-left: 170px;
+}
+#head16{
+    color: white;
+    margin-left: 250px;
+}
+#learn_10{
+    color: white;
+    text-decoration: none;
+    margin-left: 280px;
+}
+#learn_11{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+#inside_razor10{
+    height: 600px;
+    width: 102vh;
+    background-image: url(./razor9.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 10px;
+    grid-column: 2/3;
+    grid-row: 3/4;
+}
+#head17{
+    color: white;
+    margin-left: 100px;
+}
+#head18{
+    color: white;
+    margin-left: 280px;
+}
+#learn_12{
+    color: white;
+    text-decoration: none;
+    margin-left: 360px;
+}
+#footer{
+    height: 500px;
+    width: 205vh;
+    background-color: black;
+    display: flex;
+}
+.f1{
+    color: rgb(150, 142, 142);
+    margin-left: 40px;
+    margin-top: 50px;
+    text-decoration: none;
+}
+#shop{
+    font-weight: bolder;
+    color: rgb(165, 25, 25);
+    font-size: large;
+}
+.insideshop{
+    color: gray !important;
+    text-decoration: none;
+}
+.f2{
+    color: rgb(150, 142, 142);
+    margin-top: 50px;
+    margin-left: 40px;
+}
+.f3{
+    color: rgb(150, 142, 142);
+    margin-top: 50px;
+    margin-left:40px ;
+}
+.f4{
+    color: rgb(150, 142, 142);
+    margin-top: 50px;
+    margin-left: 40px;
+}
+.green{
+    color: green;
+    margin-top: 50px;
+    margin-left: 400px;
+}
+.last{
+    height: 80px;
+    width: 205vh;
+    background-color: black;
+    color: rgb(178, 170, 170);
+}
+#last_1{
+    margin-top: 30px;
+}
